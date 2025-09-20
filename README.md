@@ -1,2 +1,2 @@
 # thesis-source-code
-Contain code to download the dataset, training, testing, and simulation
+Contain code to test and simulation
